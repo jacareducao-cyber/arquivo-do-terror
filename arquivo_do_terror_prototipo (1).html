@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111014">
+<title>Arquivo do Terror — Biblioteca de Revistas de Terror</title>
+<meta name="description" content="Catálogo de revistas clássicas de terror em português. Pesquise coleções, edições e histórias.">
+<style>
+:root{--bg:#111014;--panel:#1b191f;--panel2:#242129;--text:#f5f0ed;--muted:#b8afb3;--red:#a52c36;--red2:#d24a50;--line:#39333b}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 85% 0%,#35171d 0,transparent 30%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{padding:26px 18px 20px;border-bottom:1px solid var(--line);background:linear-gradient(120deg,rgba(91,23,31,.72),rgba(17,16,20,.96))}
+.wrap{max-width:1080px;margin:auto}
+.brand{font-size:clamp(27px,6vw,42px);font-weight:900;letter-spacing:.045em;line-height:1.05}
+.brand span{color:#e35a60}
+.tag{margin:9px 0 0;color:#d2c6c8;font-size:13px;letter-spacing:.13em;text-transform:uppercase}
+nav{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}
+nav a{color:#f5eeee;text-decoration:none;background:#ffffff12;border:1px solid #ffffff20;padding:8px 12px;border-radius:999px;font-size:13px}
+main{max-width:1080px;margin:auto;padding:22px 16px 48px}
+.hero{padding:22px 20px;border:1px solid #5b343b;border-radius:18px;background:linear-gradient(120deg,#34171e,#20191f 68%,#17151a);margin-bottom:22px}
+.hero h1{font-size:clamp(23px,5vw,34px);margin:0 0 8px}
+.hero p{color:#d4c8ca;line-height:1.55;margin:0;max-width:680px}
+.searchrow{display:flex;gap:9px;margin-top:18px}
+input{min-width:0;flex:1;background:#0f0e12;border:1px solid #55434a;border-radius:12px;padding:14px;color:white;font-size:16px;outline:none}
+input:focus{border-color:var(--red2);box-shadow:0 0 0 3px #d24a5022}
+button{border:0;border-radius:12px;background:var(--red);color:white;font-weight:700;padding:0 17px;font-size:14px}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:26px 0 13px}
+h2{font-size:20px;margin:0}
+.small{font-size:12px;color:var(--muted)}
+.filters{display:flex;gap:8px;overflow:auto;padding:2px 0 10px}
+.chip{white-space:nowrap;background:var(--panel);border:1px solid var(--line);color:#e9dfe1;border-radius:999px;padding:8px 12px;font-size:13px;cursor:pointer}
+.chip.active{background:#57232b;border-color:#a64a53}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{background:linear-gradient(155deg,#252129,#19171c);border:1px solid var(--line);border-radius:15px;overflow:hidden;min-width:0}
+.cover{height:170px;display:flex;align-items:center;justify-content:center;text-align:center;padding:15px;position:relative;isolation:isolate;background:radial-gradient(circle at 50% 35%,#78313a,#28151b 65%,#100e12)}
+.cover:before{content:"";position:absolute;inset:9px;border:1px solid #d6a3a044;z-index:-1}
+.cover:after{content:"";position:absolute;width:90px;height:90px;border-radius:50%;border:1px solid #e7c2c255;box-shadow:0 0 35px #d24a5033;z-index:-1}
+.cover b{font-family:Georgia,serif;font-size:clamp(21px,5vw,30px);text-shadow:0 2px 12px #000;letter-spacing:.06em}
+.cover em{display:block;font-size:9px;letter-spacing:.22em;font-style:normal;margin-top:8px;color:#f2d9d8}
+.cardbody{padding:12px}
+.card h3{margin:0 0 5px;font-size:16px}
+.card p{margin:0;color:var(--muted);font-size:12px;line-height:1.4}
+.status{display:inline-block;margin-top:10px;font-size:10px;color:#f0c9a2;background:#5a40251f;border:1px solid #80613d;padding:5px 7px;border-radius:6px}
+.card button{width:100%;margin-top:11px;padding:10px;font-size:12px;background:#33252b;border:1px solid #67414a}
+.note{margin-top:24px;padding:14px;border-radius:12px;background:#1b191f;border:1px solid var(--line);color:#c9bec1;font-size:12px;line-height:1.55}
+footer{border-top:1px solid var(--line);padding:20px 16px;text-align:center;color:#93888d;font-size:12px}
+.empty{display:none;color:var(--muted);padding:24px;text-align:center}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.cover{height:220px}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="brand">ARQUIVO <span>DO TERROR</span></div>
+  <div class="tag">Biblioteca de revistas clássicas de terror</div>
+  <nav><a href="#colecoes">Coleções</a><a href="#sobre">Sobre o acervo</a><a href="#contato">Contato</a></nav>
+ </div>
+</header>
+<main>
+ <section class="hero">
+  <h1>O terror clássico em português.</h1>
+  <p>Um catálogo para descobrir revistas, coleções e edições históricas de horror publicadas em português. Consulte o que já está identificado e acompanhe a expansão do acervo.</p>
+  <div class="searchrow">
+   <input id="search" type="search" placeholder="Buscar revista ou coleção..." aria-label="Buscar revista ou coleção">
+   <button onclick="document.getElementById('search').focus()">Buscar</button>
+  </div>
+ </section>
+ <div class="sectionhead" id="colecoes"><h2>Explore as coleções</h2><span class="small" id="count">12 coleções</span></div>
+ <div class="filters" aria-label="Filtros">
+  <button class="chip active" data-filter="todas">Todas</button>
+  <button class="chip" data-filter="brasil">Brasileiras</button>
+  <button class="chip" data-filter="classicos">Clássicos traduzidos</button>
+ </div>
+ <section class="grid" id="grid">
+  <article class="card" data-name="Calafrio" data-type="brasil"><div class="cover"><div><b>CALAFRIO</b><em>REVISTA DE TERROR</em></div></div><div class="cardbody"><h3>Calafrio</h3><p>Quadrinhos brasileiros de horror.</p><span class="status">Catálogo em construção</span><button onclick="info('Calafrio')">Ver coleção</button></div></article>
+  <article class="card" data-name="Kripta Cripta" data-type="classicos"><div class="cover" style="background:radial-gradient(circle at 50% 35%,#8b633e,#2d1b20 65%,#100e12)"><div><b>KRIPTA</b><em>HISTÓRIAS DE TERROR</em></div></div><div class="cardbody"><h3>Kripta</h3><p>Antologia clássica publicada no Brasil.</p><span class="status">Catálogo em construção</span><button onclick="info('Kripta')">Ver coleção</button></div></article>
+  <article class="card" data-name="Spektro" data-type="brasil"><div class="cover" style="background:radial-gradient(circle at 50% 35%,#345b5a,#1c2027 65%,#100e12)"><div><b>SPEKTRO</b><em>TERROR E MISTÉRIO</em></div></div><div class="cardbody"><h3>Spektro</h3><p>Terror, suspense e ficção científica.</p><span class="status">Catálogo em construção</span><button onclick="info('Spektro')">Ver coleção</button></div></article>
+  <article class="card" data-name="Mestres do Terror" data-type="brasil"><div class="cover"><div><b>MESTRES<br>DO TERROR</b><em>HISTÓRIAS MACABRAS</em></div></div><div class="cardbody"><h3>Mestres do Terror</h3><p>Publicação brasileira de horror.</p><span class="status">Catálogo em construção</span><button onclick="info('Mestres do Terror')">Ver coleção</button></div></article>
+  <article class="card" data-name="Arrepio" data-type="brasil"><div class="cover" style="background:radial-gradient(circle at 50% 35%,#6c733e,#29251b 65%,#100e12)"><div><b>ARREPIO</b><em>QUADRINHOS DE HORROR</em></div></div><div class="cardbody"><h3>Arrepio</h3><p>Revista de histórias de terror.</p><span class="status">Catálogo em construção</span><button onclick="info('Arrepio')">Ver coleção</button></div></article>
+  <article class="card" data-name="Sobrenatural" data-type="brasil"><div class="cover" style="background:radial-gradient(circle at 50% 35%,#4d4776,#211b30 65%,#100e12)"><div><b>SOBRENATURAL</b><em>O INEXPLICÁVEL</em></div></div><div class="cardbody"><h3>Sobrenatural</h3><p>Publicação de temática sobrenatural.</p><span class="status">Catálogo em construção</span><button onclick="info('Sobrenatural')">Ver coleção</button></div></article>
+  <article class="card" data-name="Histórias do Além" data-type="brasil"><div class="cover" style="background:radial-gradient(circle at 50% 35%,#526b65,#1c2929 65%,#100e12)"><div><b>HISTÓRIAS<br>DO ALÉM</b><em>CONTOS SOBRENATURAIS</em></div></div><div class="cardbody"><h3>Histórias do Além</h3><p>Antologia de histórias sobrenaturais.</p><span class="status">Catálogo em construção</span><button onclick="info('Histórias do Além')">Ver coleção</button></div></article>
+  <article class="card" data-name="Aventuras Macabras" data-type="brasil"><div class="cover" style="background:radial-gradient(circle at 50% 35%,#82452e,#2b1718 65%,#100e12)"><div><b>AVENTURAS<br>MACABRAS</b><em>MEDO E SUSPENSE</em></div></div><div class="cardbody"><h3>Aventuras Macabras</h3><p>Quadrinhos de horror e suspense.</p><span class="status">Catálogo em construção</span><button onclick="info('Aventuras Macabras')">Ver coleção</button></div></article>
+  <article class="card" data-name="A Tumba de Drácula" data-type="classicos"><div class="cover" style="background:radial-gradient(circle at 50% 35%,#7c263a,#25121b 65%,#100e12)"><div><b>DRÁCULA</b><em>A TUMBA DO VAMPIRO</em></div></div><div class="cardbody"><h3>A Tumba de Drácula</h3><p>Série clássica publicada em português.</p><span class="status">Catálogo em construção</span><button onclick="info('A Tumba de Drácula')">Ver coleção</button></div></article>
+  <article class="card" data-name="Frankenstein" data-type="classicos"><div class="cover" style="background:radial-gradient(circle at 50% 35%,#64715d,#20251e 65%,#100e12)"><div><b>FRANKENSTEIN</b><em>O MONSTRO CLÁSSICO</em></div></div><div class="cardbody"><h3>Frankenstein</h3><p>Histórias do personagem em edições brasileiras.</p><span class="status">Catálogo em construção</span><button onclick="info('Frankenstein')">Ver coleção</button></div></article>
+  <article class="card" data-name="Mirza A Mulher Vampiro" data-type="brasil"><div class="cover" style="background:radial-gradient(circle at 50% 35%,#713b65,#27182c 65%,#100e12)"><div><b>MIRZA</b><em>A MULHER VAMPIRO</em></div></div><div class="cardbody"><h3>Mirza – A Mulher Vampiro</h3><p>Personagem brasileira de terror.</p><span class="status">Catálogo em construção</span><button onclick="info('Mirza – A Mulher Vampiro')">Ver coleção</button></div></article>
+  <article class="card" data-name="Lobisomem" data-type="brasil"><div class="cover" style="background:radial-gradient(circle at 50% 35%,#596b45,#20271c 65%,#100e12)"><div><b>LOBISOMEM</b><em>A LUA CHEIA CHEGOU</em></div></div><div class="cardbody"><h3>Lobisomem</h3><p>Histórias e publicações brasileiras sobre licantropia.</p><span class="status">Catálogo em construção</span><button onclick="info('Lobisomem')">Ver coleção</button></div></article>
+ </section>
+ <div class="empty" id="empty">Nenhuma coleção encontrada. Tente outro termo.</div>
+ <section class="note" id="sobre"><strong>Sobre o acervo:</strong> esta é a primeira versão do catálogo. As capas gráficas acima são apenas elementos provisórios de apresentação, não reproduções das capas originais. A inclusão de uma coleção no catálogo não significa que todas as suas edições estejam disponíveis para leitura ou download. Os arquivos serão vinculados ou publicados somente quando houver autorização ou licença adequada.</section>
+ <section class="note" id="contato"><strong>Próxima etapa:</strong> completar os dados das coleções, identificar números e anos de publicação e adicionar fontes de leitura autorizadas.</section>
+</main>
+<footer>ARQUIVO DO TERROR · Quadrinhos clássicos em português</footer>
+<script>
+const search=document.getElementById('search'), cards=[...document.querySelectorAll('.card')], chips=[...document.querySelectorAll('.chip')];
+let filter='todas';
+function update(){let q=search.value.toLocaleLowerCase('pt-BR'),visible=0;cards.forEach(c=>{let ok=c.dataset.name.toLocaleLowerCase('pt-BR').includes(q)&&(filter==='todas'||c.dataset.type===filter);c.style.display=ok?'':'none';if(ok)visible++});document.getElementById('count').textContent=visible+' coleções';document.getElementById('empty').style.display=visible?'none':'block'}
+search.addEventListener('input',update);
+chips.forEach(b=>b.addEventListener('click',()=>{chips.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));
+function info(name){alert(name+': ficha em preparação. Ainda não há edições digitais integradas nesta versão.')}
+</script>
+</body>
+</html>
